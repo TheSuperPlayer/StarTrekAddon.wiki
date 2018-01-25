@@ -1,4 +1,3 @@
-# Shuttle Type 11
 The Shuttle Type 11 is a flyable shuttle. It is shielded and has weapons.
 
 ### Stats
