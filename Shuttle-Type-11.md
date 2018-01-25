@@ -1,0 +1,19 @@
+# Shuttle Type 11
+The Shuttle Type 11 is a flyable shuttle. It is shielded and has weapons.
+
+### Stats
+* Hull: 10000
+* Shield: 5000 with 5 regeneration every tick
+* Maximum Speed: 10000
+* Warp Engine: Yes
+
+### Weapons
+* Phaser Array: 60 damage per second
+* Photon Torpedos: 350 damage per hit
+
+### Usage
+* In order to fly go into the cockpit and press USE while pointing at button saying "Enter"
+* Shield can be toggled two ways
+1. Press R or your reload button while flying
+2. Use the Shield Toggle button located at the right screen
+
