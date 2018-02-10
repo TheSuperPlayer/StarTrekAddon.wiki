@@ -12,6 +12,7 @@ The Shuttle Type 11 is a flyable shuttle. It is shielded and has weapons.
 
 ### Usage
 * In order to fly go into the cockpit and press USE while pointing at button saying "Enter"
+* Controls are just like moving around as a player
 * Shield can be toggled two ways
 1. Press R or your reload button while flying
 2. Use the Shield Toggle button located at the right screen
