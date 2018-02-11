@@ -12,8 +12,13 @@ The Shuttle Type 11 is a flyable shuttle. It is shielded and has weapons.
 
 ### Warp-Drive
 * In order to use the warp drive you need to have the wire addon.
-* Set the input Warp Destination to the vector where you want to warp to
-* Set the input Warp to 1 in order to initiate the jump
+* Connect the input "Warp Destination" to the Vector where you want to warp to. (Use GPS, E2, Starfall, etc.)
+* Connect the input Warp to a button, numpad or e2. When this is receives an input of 1, the shuttle will warp.
+* It will NOT warp when there is no destination set OR the set coordinates are outside of the world.
+
+### Transporter
+* Connect the input "Beam up" to a button, numpad or e2. When this is receives an input of 1, the owner will be beamed into the shuttle.
+* Connect the input "Beam down" to a button, numpad or e2. When this is receives an input of 1, the owner will be beamed under the shuttle. This will NOT work when there isnt enough space between the shuttle and the ground to fit a player.
 
 ### Usage
 * In order to fly go into the cockpit and press USE while pointing at button saying "Enter"
