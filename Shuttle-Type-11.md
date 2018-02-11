@@ -10,6 +10,11 @@ The Shuttle Type 11 is a flyable shuttle. It is shielded and has weapons.
 * Phaser Array: 60 damage per second
 * Photon Torpedos: 350 damage per hit
 
+### Warp-Drive
+* In order to use the warp drive you need to have the wire addon.
+* Set the input Warp Destination to the vectro where you want to warp to
+* Set the input Warp to 1 in order to initiate the jump
+
 ### Usage
 * In order to fly go into the cockpit and press USE while pointing at button saying "Enter"
 * Controls are just like moving around as a player
